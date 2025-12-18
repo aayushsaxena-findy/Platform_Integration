@@ -15,8 +15,9 @@ def check_repo_activity(username):
             # Parse the timestamp from GitHub (e.g., "2023-10-05T14:30:00Z")
             last_push = datetime.strptime(repo['pushed_at'], "%Y-%m-%dT%H:%M:%SZ")
             days_ago = (datetime.now() - last_push).days
+
+Add a row 
             
-            # Determine status based on "Recency"
             if days_ago < 7:
                 status = "🔥 Active"
             elif days_ago < 30:
